@@ -1,0 +1,24 @@
+# Maven / Java
+target/
+*.class
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JavaFX / runtime
+*.jar
